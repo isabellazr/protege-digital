@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Protege Digital: aprenda a reconhecer golpes virtuais e proteger seus dados.">
+  <title>Protege Digital | Segurança começa com informação</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#inicio" aria-label="Protege Digital - início"><span class="escudo">✓</span> Protege Digital</a>
+    <nav aria-label="Navegação principal">
+      <a href="#analisador">Analisar link</a>
+      <a href="#golpes">Golpes comuns</a>
+      <a href="#dicas">Como se proteger</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#sobre">Sobre o projeto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-texto">
+        <p class="etiqueta">EDUCAÇÃO EM SEGURANÇA DA INFORMAÇÃO</p>
+        <h1>Na internet, <span>informação é proteção.</span></h1>
+        <p>Aprenda a reconhecer tentativas de golpe, cuidar dos seus dados e navegar com mais segurança.</p>
+        <a class="botao" href="#analisador">Analisar um link</a>
+      </div>
+      <div class="hero-card" aria-label="Ilustração de proteção digital">
+        <div class="escudo-grande">✓</div>
+        <strong>Proteja seus dados</strong>
+        <span>Pense antes de clicar.</span>
+      </div>
+    </section>
+
+    <section class="secao" id="analisador">
+      <div class="cabecalho-secao">
+        <h2>Analisador educativo de links</h2>
+        <p id="ajuda-link">Cole um endereço completo com https:// ou http://. A análise acontece no navegador e não abre nem envia o endereço.</p>
+      </div>
+      <form id="form-link" class="painel-link" novalidate>
+        <noscript>Ative o JavaScript para usar o analisador.</noscript>
+        <label for="entrada-link">Endereço do link</label>
+        <input id="entrada-link" type="text" inputmode="url" autocomplete="off"
+          autocapitalize="off" spellcheck="false" placeholder="https://example.com"
+          aria-describedby="ajuda-link" required>
+        <button class="botao" id="botao-link" type="submit" disabled>Analisar link</button>
+        <div id="resultado-link" role="status" aria-atomic="true"></div>
+      </form>
+    </section>
+
+    <section class="secao" id="golpes">
+      <div class="cabecalho-secao">
+        <p class="etiqueta">FIQUE ATENTO</p>
+        <h2>Conheça alguns golpes comuns</h2>
+        <p>Veja sinais que podem indicar uma tentativa de fraude. Os exemplos abaixo são fictícios e educativos.</p>
+      </div>
+      <div class="cartoes">
+        <article class="cartao">
+          <div class="icone">✉</div>
+          <h3>Phishing</h3>
+          <p>Mensagens que fingem ser de empresas ou instituições para induzir você a informar senhas ou dados pessoais.</p>
+          <strong>Sinal de alerta:</strong>
+          <p>Remetente estranho, link inesperado ou pedido urgente de dados.</p>
+        </article>
+        <article class="cartao">
+          <div class="icone">▣</div>
+          <h3>Golpe no WhatsApp</h3>
+          <p>Criminosos podem se passar por conhecidos e pedir dinheiro ou códigos de confirmação.</p>
+          <strong>Sinal de alerta:</strong>
+          <p>Pedido inesperado de transferência ou código recebido por SMS.</p>
+        </article>
+        <article class="cartao">
+          <div class="icone">▤</div>
+          <h3>Falso prêmio ou promoção</h3>
+          <p>Ofertas muito vantajosas podem ser usadas para atrair pessoas a páginas falsas.</p>
+          <strong>Sinal de alerta:</strong>
+          <p>Prêmio que você não participou para ganhar ou cobrança para liberar recompensa.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faixa-alerta">
+      <div>
+        <p class="etiqueta">REGRA DE OURO</p>
+        <h2>Desconfie da urgência.</h2>
+        <p>Antes de clicar, pagar ou compartilhar informações, pare e confirme a solicitação por um canal oficial.</p>
+      </div>
+    </section>
+
+    <section class="secao" id="dicas">
+      <div class="cabecalho-secao">
+        <p class="etiqueta">BOAS PRÁTICAS</p>
+        <h2>Atitudes que ajudam a proteger você</h2>
+      </div>
+      <div class="lista-dicas">
+        <div><span>01</span><p><strong>Use senhas fortes e diferentes.</strong><br>Evite repetir a mesma senha em vários serviços.</p></div>
+        <div><span>02</span><p><strong>Ative a autenticação em duas etapas.</strong><br>Ela adiciona uma camada extra de proteção às suas contas.</p></div>
+        <div><span>03</span><p><strong>Confira antes de clicar.</strong><br>Verifique o remetente e procure o site ou aplicativo oficial por conta própria.</p></div>
+        <div><span>04</span><p><strong>Nunca compartilhe códigos.</strong><br>Instituições e pessoas de confiança não devem pedir seu código de acesso.</p></div>
+        <div><span>05</span><p><strong>Mantenha seus dispositivos atualizados.</strong><br>Atualizações corrigem falhas e melhoram a segurança.</p></div>
+      </div>
+    </section>
+
+    <section class="secao quiz-area" id="quiz">
+      <div class="cabecalho-secao">
+        <p class="etiqueta">TESTE SEUS CONHECIMENTOS</p>
+        <h2>Quiz: você saberia identificar?</h2>
+        <p>Escolha a alternativa que considera mais segura.</p>
+      </div>
+      <div class="quiz-cartao">
+        <p id="pergunta" class="pergunta">Uma pessoa que diz ser do banco pede sua senha por mensagem. O que você faz?</p>
+        <div id="alternativas" class="alternativas">
+          <button class="alternativa" data-correta="false">Envio a senha para resolver rapidamente.</button>
+          <button class="alternativa" data-correta="true">Não envio e entro em contato com o banco por um canal oficial.</button>
+          <button class="alternativa" data-correta="false">Encaminho a mensagem para amigos.</button>
+        </div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+        <button id="proxima" class="botao botao-secundario" hidden>Ver outra pergunta</button>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <p class="etiqueta">SOBRE O PROJETO</p>
+      <h2>Segurança digital começa com conhecimento.</h2>
+      <p>O Protege Digital é um projeto educativo desenvolvido como atividade acadêmica. Seu objetivo é compartilhar orientações básicas para ajudar a população a reconhecer golpes virtuais e adotar hábitos mais seguros na internet.</p>
+      <p class="aviso">Este site tem finalidade educativa. O analisador examina apenas a estrutura do endereço. Mesmo sem sinais nesta análise, confirme o endereço por um canal oficial antes de compartilhar dados.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Protege Digital — Projeto acadêmico de conscientização em segurança da informação.</p>
+  </footer>
+</body>
+</html>
